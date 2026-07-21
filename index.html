@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yashasvi Gupta — Backend Developer</title>
+<title>Yashasvi Gupta — Java Backend Developer</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
 
@@ -29,6 +29,7 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 
 html{scroll-behavior:smooth;}
+html,body{overflow-x:hidden;max-width:100%;}
 
 body{
   background:var(--bg);
@@ -39,6 +40,7 @@ body{
   font-family:var(--font-body);
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
+  word-wrap:break-word;overflow-wrap:break-word;
 }
 
 a{color:inherit;text-decoration:none;}
@@ -121,6 +123,13 @@ h1.name{
 .btn-primary:hover{background:#7ff0dd;transform:translateY(-1px);}
 .btn-ghost{color:var(--text);}
 .btn-ghost:hover{border-color:var(--teal);color:var(--teal);}
+
+.elsewhere-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+.link-pill{
+  font-family:var(--font-mono);font-size:0.76rem;color:var(--text-dim);
+  border:1px solid var(--border-soft);padding:6px 13px;border-radius:20px;transition:all .15s;
+}
+.link-pill:hover{color:var(--teal);border-color:var(--teal-dim);}
 
 /* profile.json card */
 .profile-card{
@@ -330,6 +339,19 @@ footer{
   *{animation:none !important;transition:none !important;}
   html{scroll-behavior:auto;}
 }
+
+@media (max-width:480px){
+  .wrap{padding:0 18px;}
+  .hero{padding:56px 0 36px;}
+  section{padding:52px 0;}
+  .stat-strip .stat-grid{padding:0 18px;}
+  .exp-card,.project-card,.stack-module,.badge,.edu-card{padding:22px 18px;}
+  .cta-row .btn{flex:1 1 auto;justify-content:center;}
+  .contact-top{flex-direction:column;gap:24px;}
+  .edu-card{flex-direction:column;align-items:flex-start;gap:10px;}
+  .edu-gpa{text-align:left;}
+  .foot-bottom{flex-direction:column;gap:6px;}
+}
 </style>
 </head>
 <body>
@@ -354,15 +376,17 @@ footer{
 <main class="wrap hero">
   <div class="hero-grid">
     <div>
-      <div class="eyebrow"><span class="bar"></span>BACKEND DEVELOPER</div>
+      <div class="eyebrow"><span class="bar"></span>JAVA BACKEND DEVELOPER</div>
       <h1 class="name">Yashasvi Gupta</h1>
       <div class="role-line">Java 17<span class="sep">/</span>Spring Boot 3+<span class="sep">/</span>Microservices</div>
-      <p class="desc">1.5+ years at TCS building the backend for a platform that keeps <strong>15+ enterprise services</strong> talking to each other — JWT auth, Spring Cloud, and a <strong>30% cut in API response times</strong>. Currently tuning the stack for a move into product engineering.</p>
+      <p class="desc">1.5+ years at TCS building cloud-native microservices that keep 15+ enterprise services talking to each other — <strong>50+ REST APIs</strong> shipped, JWT auth, and a <strong>30% cut in API response times</strong>. Currently tuning the stack for a move into product engineering.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#experience">See the deploy log</a>
         <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/yashasvi-gupta-73481b216/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn-ghost" href="https://www.hackerrank.com/profile/Yashasvi_Gupta" target="_blank" rel="noopener">HackerRank ↗</a>
+      </div>
+      <div class="elsewhere-row">
+        <a href="https://www.linkedin.com/in/yashasvi-gupta-73481b216/" target="_blank" rel="noopener" class="link-pill">LinkedIn ↗</a>
+        <a href="https://www.hackerrank.com/profile/Yashasvi_Gupta" target="_blank" rel="noopener" class="link-pill">HackerRank ↗</a>
       </div>
     </div>
 
@@ -386,9 +410,9 @@ footer{
 <div class="stat-strip">
   <div class="stat-grid">
     <div class="stat"><div class="num">1.5+</div><div class="lbl">Years experience</div></div>
-    <div class="stat"><div class="num">15+</div><div class="lbl">Services integrated</div></div>
+    <div class="stat"><div class="num">50+</div><div class="lbl">REST APIs shipped</div></div>
     <div class="stat"><div class="num">30%</div><div class="lbl">Faster API responses</div></div>
-    <div class="stat"><div class="num">8.76</div><div class="lbl">B.Tech GPA / 10</div></div>
+    <div class="stat"><div class="num">8.76</div><div class="lbl">B.Tech CGPA / 10</div></div>
   </div>
 </div>
 
@@ -397,7 +421,7 @@ footer{
     <div class="section-head reveal">
       <div class="section-tag">// request lifecycle</div>
       <h2 class="section-title">What happens between a click and a response</h2>
-      <p class="section-sub">The shape of most systems Yashasvi has worked on — a request moving through gateway, auth, and services before it ever touches data.</p>
+      <p class="section-sub">The shape of most systems is worked on — a request moving through gateway, auth, and services before it ever touches data.</p>
     </div>
     <div class="diagram-scroll">
       <div class="diagram reveal">
@@ -428,8 +452,8 @@ footer{
     <div class="exp-card reveal">
       <div class="exp-top">
         <div>
-          <div class="exp-role">Systems Engineer</div>
-          <div class="exp-org">Tata Consultancy Services (TCS)</div>
+          <div class="exp-role">Systems Engineer Prime</div>
+          <div class="exp-org">Java Backend Developer · Tata Consultancy Services (TCS)</div>
         </div>
       </div>
       <div class="exp-meta">
@@ -437,17 +461,22 @@ footer{
         <span>Jan 2025 — Present</span>
       </div>
       <div class="log">
-        <div class="log-item">Designed and built scalable microservices in Java 17 and Spring Boot 3+ alongside senior engineers, wiring together 15+ enterprise services on a large digital platform.</div>
-        <div class="log-item">Led the migration of legacy services from Java 8 to Java 17, improving runtime performance, maintainability, and compatibility with modern Spring Boot.</div>
-        <div class="log-item">Implemented Spring Cloud service discovery, centralized config, and API Gateway routing for resilient, fault-tolerant service-to-service communication.</div>
-        <div class="log-item">Tuned database schemas, query patterns, and caching strategy across PostgreSQL, Redis, and HikariCP connection pooling.</div>
-        <div class="log-item">Built authentication and authorization flows with Spring Security and JWT, and set up Jenkins CI/CD pipelines with SonarQube quality gates.</div>
-        <div class="log-item">Wrote and maintained REST API test suites with JUnit, Mockito, and Postman to improve regression coverage and cut production defects.</div>
+        <div class="log-item">Developed and maintained scalable microservices in Java 17 and Spring Boot 3+, supporting integration across 15+ enterprise services on a large-scale digital platform.</div>
+        <div class="log-item">Migrated microservices from Java 8 to Java 17 and Spring Boot to 3.x; introduced automated quality gates (SonarQube, Checkstyle, Spotless, pre-commit hooks), cutting style violations by 80%+.</div>
+        <div class="log-item">Centralized dependency and configuration management across 8 microservices using a Maven Parent POM and Spring Cloud Config Server, eliminating duplication and enabling environment-specific configs.</div>
+        <div class="log-item">Implemented Spring Cloud components — Eureka Service Discovery, Spring Cloud Config, and API Gateway — for resilient, fault-tolerant service-to-service communication.</div>
+        <div class="log-item">Built an AOP-based logging library across all microservices for entry/exit logging, request tracing, and execution metrics; integrated with ELK for real-time observability, cutting debugging time by up to 50%.</div>
+        <div class="log-item">Optimized PostgreSQL schemas, query patterns, and Redis caching with HikariCP connection pooling, improving API response times by 30%.</div>
+        <div class="log-item">Implemented authentication and authorization flows with Spring Security and JWT; maintained Jenkins CI/CD pipelines with SonarQube quality gates for consistent, reliable releases.</div>
+        <div class="log-item">Built 50+ REST APIs, cron jobs, and asynchronous workflows from scratch; refactored complex legacy database functions into maintainable service layers using design patterns.</div>
+        <div class="log-item">Hands-on with Eureka service registry, Spring Cloud Gateway, Resilience4j circuit breaking, and distributed tracing with Zipkin.</div>
       </div>
       <div class="metrics-row">
         <span class="metric-chip">15+ services integrated</span>
+        <span class="metric-chip">50+ REST APIs shipped</span>
         <span class="metric-chip">30% faster API responses</span>
-        <span class="metric-chip">Java 8 → 17 migration led</span>
+        <span class="metric-chip">50% faster debugging via ELK</span>
+        <span class="metric-chip">80%+ fewer style violations</span>
       </div>
     </div>
   </div>
@@ -459,46 +488,24 @@ footer{
       <div class="section-tag">// projects</div>
       <h2 class="section-title">Shipped</h2>
     </div>
-    <div class="projects-grid">
-      <div class="project-card reveal">
-        <div class="project-head">
-          <div class="project-name">Global Digital Insight Application (DIA)</div>
-          <div class="project-tag">enterprise platform</div>
-        </div>
-        <ul class="project-bullets">
-          <li>Built core modules of a microservices platform in Java 17 and Spring Boot 3+, enabling real-time integration across 15+ enterprise services.</li>
-          <li>Implemented Eureka Service Discovery, Spring Cloud Config Server, and API Gateway routing to support scalable, resilient inter-service communication.</li>
-          <li>Set up centralized dependency management via a shared Parent POM and reusable utility libraries, cutting repetitive setup work for new services.</li>
-        </ul>
-        <div class="chip-row">
-          <span class="chip">Java 17</span>
-          <span class="chip">Spring Boot 3+</span>
-          <span class="chip">Eureka</span>
-          <span class="chip">Spring Cloud Config</span>
-          <span class="chip">API Gateway</span>
-          <span class="chip">Maven</span>
-        </div>
+    <div class="project-card reveal">
+      <div class="project-head">
+        <div class="project-name">Rate Limiting Service (Token Bucket Algorithm)</div>
+        <div class="project-tag">systems design</div>
       </div>
-
-      <div class="project-card reveal">
-        <div class="project-head">
-          <div class="project-name">Pan India 4G Rollout</div>
-          <div class="project-tag">telecom infrastructure</div>
-        </div>
-        <ul class="project-bullets">
-          <li>Enhanced a legacy Java-based enterprise application supporting the Pan India 4G Rollout program through performance optimization and feature development.</li>
-          <li>Integrated HikariCP connection pooling, improving database connection efficiency by 35% and enhancing application scalability.</li>
-          <li>Optimized SQL queries and resolved production issues, improving application stability and user experience.</li>
-        </ul>
-        <div class="metrics-row" style="margin-top:0;margin-bottom:22px;">
-          <span class="metric-chip">+35% DB connection efficiency</span>
-        </div>
-        <div class="chip-row">
-          <span class="chip">Java</span>
-          <span class="chip">HikariCP</span>
-          <span class="chip">SQL Optimization</span>
-          <span class="chip">Legacy Modernization</span>
-        </div>
+      <ul class="project-bullets">
+        <li>Implemented a high-performance rate limiting service in Java and Spring Boot using the Token Bucket algorithm, enforcing 100 requests per second (RPS) per client to protect backend APIs from traffic spikes.</li>
+        <li>Validated performance using Apache JMeter, sustaining 100 RPS with low latency while consistently rejecting requests exceeding configured limits using appropriate HTTP status codes.</li>
+      </ul>
+      <div class="metrics-row" style="margin-top:0;margin-bottom:22px;">
+        <span class="metric-chip">100 RPS sustained under load</span>
+      </div>
+      <div class="chip-row">
+        <span class="chip">Java</span>
+        <span class="chip">Spring Boot</span>
+        <span class="chip">Token Bucket Algorithm</span>
+        <span class="chip">Rate Limiting</span>
+        <span class="chip">Apache JMeter</span>
       </div>
     </div>
   </div>
@@ -524,7 +531,7 @@ footer{
           <span class="pill">Spring Boot <span class="ver">3+</span></span>
           <span class="pill">Spring Cloud</span>
           <span class="pill">Spring Security</span>
-          <span class="pill">Spring JPA</span>
+          <span class="pill">Spring Data JPA</span>
           <span class="pill">Microservices</span>
           <span class="pill">REST APIs</span>
           <span class="pill">API Gateway</span>
@@ -559,6 +566,7 @@ footer{
           <span class="pill">JUnit</span>
           <span class="pill">Mockito</span>
           <span class="pill">Agile/Scrum</span>
+          <span class="pill">JMeter</span>
         </div>
       </div>
     </div>
@@ -579,7 +587,7 @@ footer{
       </div>
       <div class="badge reveal">
         <div class="b-icon">✦</div>
-        <div class="b-title">Star of the Month</div>
+        <div class="b-title">Three-Time Star of the Month</div>
         <div class="b-sub">TCS</div>
       </div>
       <div class="badge reveal">
@@ -603,7 +611,7 @@ footer{
         <div class="edu-school">Kurukshetra University, Haryana</div>
         <div class="edu-dates">Sept 2020 — July 2024</div>
       </div>
-      <div class="edu-gpa">GPA 8.76 / 10</div>
+      <div class="edu-gpa">CGPA 8.76 / 10</div>
     </div>
   </div>
 </section>
@@ -628,10 +636,13 @@ footer{
         <div class="contact-row">
           <a href="https://www.hackerrank.com/profile/Yashasvi_Gupta" target="_blank" rel="noopener" class="link-out">hackerrank.com/Yashasvi_Gupta ↗</a>
         </div>
+        <div class="contact-row">
+          <a href="https://github.com/yashgupta3538" target="_blank" rel="noopener" class="link-out">github.com/yashgupta3538 ↗</a>
+        </div>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>Yashasvi Gupta — Backend Developer</span>
+      <span>Yashasvi Gupta — Java Backend Developer</span>
       <span>status: 200 OK · last deploy Jan 2025</span>
     </div>
   </div>
